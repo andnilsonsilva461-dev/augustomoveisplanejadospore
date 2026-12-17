@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /supabase.sql
+Disallow: /LEIA-ME.txt
+
+Sitemap: https://augustomoveisplanejados.com.br/sitemap.xml
