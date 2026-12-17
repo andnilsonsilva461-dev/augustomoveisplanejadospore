@@ -1,0 +1,23 @@
+ORDEM DE PUBLICAÇÃO
+
+1) SUPABASE
+   a. Crie um projeto novo.
+   b. Authentication > Users > Add user: crie as duas contas (contato@... e andnilsonsilva461@gmail.com),
+      com a senha de cada uma e marcando "Auto Confirm User".
+   c. Authentication > Sign In / Providers: desative "Allow new users to sign up".
+   d. SQL Editor: cole e rode o arquivo supabase.sql (inteiro).
+   e. Project Settings > API: copie a Project URL e a chave "anon" (publishable).
+
+2) CONFIG.JS
+   Preencha com a URL e a chave anon copiadas no passo 1e.
+   A lista adminEmails já está com os dois e-mails. Não mude sem mudar também o supabase.sql.
+
+3) GITHUB
+   Crie um repositório e envie TODO o conteúdo desta pasta (index.html, config.js, css/, js/, imagens/).
+   Não envie o supabase.sql como parte do site, se preferir: ele não é usado pelo navegador.
+
+4) VERCEL
+   Add New > Project > importe o repositório. Framework: "Other". Não precisa de build.
+   Depois do deploy, teste o painel com as duas contas e uma conta qualquer (deve ser recusada).
+
+As senhas NÃO devem ir para o código. Troque-as depois de cadastrar, porque elas foram enviadas em texto.
