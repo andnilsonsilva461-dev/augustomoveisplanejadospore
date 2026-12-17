@@ -9,4 +9,4 @@ window.SUPABASE_CONFIG = {
 
 // 2) Google Analytics: ID de medição (ex.: G-ABC123XYZ).
 // Só é carregado depois que o visitante clicar em "Aceitar" no aviso de privacidade.
-window.SITE_CONFIG = { gaId: "G-XXXXXXXXXX" };
+window.SITE_CONFIG = { gaId: "G-PLPCM0LL8Z" };
