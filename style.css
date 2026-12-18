@@ -359,3 +359,8 @@ footer .logo{background:#FFF7EA;width:190px;height:44px}footer b{font-weight:500
  .fr-l{justify-items:center;justify-self:center}
  .fr>.fr-c{justify-self:center}
 }
+
+/* 30. bloco de texto para o Google (serviços e região) */
+.seo-lista{padding:48px 6vw 24px;max-width:1100px;margin:0 auto;font-size:15px;line-height:1.6}
+.seo-lista h2{font-size:20px;margin:0 0 10px}
+.seo-lista ul{padding-left:20px;margin:10px 0 0}
